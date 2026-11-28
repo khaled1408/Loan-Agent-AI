@@ -1,0 +1,48 @@
+========================================================================
+BASELINE TEST RESULTS (PRE-MODIFICATION)
+Date: 2026-11-27
+========================================================================
+
+1. REPOSITORY: AI-LOAN-PROCESSIGN-AGENT
+Source: https://github.com/Jagadeep2010/AI-LOAN-PROCESSIGN-AGENT
+Commit: 1503e01 (Add files via upload)
+License: None present in repository
+
+Existing Test Suite:
+- None found (no tests/ directory or test_*.py files).
+
+Baseline Import / Smoke Test:
+Command: .\.venv\Scripts\python.exe -c "import agent, models, llm_provider, tools, prompts"
+Result: FAILED (ModuleNotFoundError)
+Traceback:
+  File "C:\projects\local ai systems\GROUP_PROJECT\AI-LOAN-PROCESSIGN-AGENT\agent.py", line 48, in <module>
+    from src.models import (
+ModuleNotFoundError: No module named 'src'
+
+Root Cause:
+- Files were committed flat at repository root (models.py, tools.py, prompts.py, llm_provider.py, agent.py, app.py), while agent.py (and likely app.py/tools.py) imports from `src.*`.
+- Missing document upload/OCR/PDF/DOCX extraction, deterministic bank policy engine, and automated tests.
+
+------------------------------------------------------------------------
+
+2. REPOSITORY: invoice-reconciler
+Source: https://github.com/Mustadz0/invoice-reconciler
+Commit: a9527b3 (Add social preview image)
+License: MIT
+
+Existing Test Suite:
+Command: .\.venv\Scripts\python.exe -m pytest test_reconciler.py -v
+Result: 6 PASSED in 0.09s
+- test_parse_invoice_txt PASSED
+- test_parse_bank_csv PASSED
+- test_fuzzy_match PASSED
+- test_database PASSED
+- test_reconciliation PASSED
+- test_parse_extract_text_txt PASSED
+
+Baseline Gaps Identified:
+- No local Ollama integration (only optional Groq API).
+- No OCR implementation for scanned images/PDFs when Tesseract is absent.
+- No XLSX/XLS bank statement import or manual column mapping UI/API.
+- Missing advanced reconciliation states (partial payment, multiple payments, overpaid, amount/date mismatch, duplicate invoice, duplicate transaction).
+- Synthetic dataset limited to 3 TXT invoices and 1 small CSV.

@@ -1,0 +1,5 @@
+LOAN APPLICATION FORM
+Applicant Name: David Kim
+Email: david.kim@example.com
+Loan Purpose: personal
+Requested Loan Amount: $15,000

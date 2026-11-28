@@ -1,0 +1,17 @@
+LOAN APPLICATION PACKAGE
+Applicant Name: Alice Johnson
+Email: alice.johnson@example.com
+Phone: 555-0199
+SSN Last 4: 8821
+Employment Status: Employed
+Employer Name: Horizon Tech Inc
+Years Employed: 6.5
+Annual Income: $115,000
+Existing Monthly Debt: $950
+Existing Total Debt: $18,000
+Credit Score: 760
+Loan Purpose: home_purchase
+Requested Loan Amount: $300,000
+Loan Term: 360 months
+Property Value: $400,000
+Included Documents: Pay Stub, Tax Return 1040, Bank Statement, Driver's License, Employment Verification, Property Appraisal

@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+markers = [
+    "integration: tests requiring a running LLM (Ollama or Gemini)",
+]
+testpaths = ["tests"]
